@@ -22,7 +22,7 @@ Requires a Java 21 JDK. The published artifacts target Java 17.
 
 ## Use
 
-Two artifacts, group `io.github.markpollack`, version `2.0.0-SNAPSHOT`:
+Two artifacts, group `io.github.markpollack`, version `2.0.0`:
 
 - `journal-ocsf-writer`: captures a CLI (launching it, reading its standard output, or replaying a
   recording) and writes the run package; `OcsfWriterTool launch|capture|replay` is its command line,
@@ -40,7 +40,7 @@ written before 2.0.0 is refused as an unsupported format; read it with the Journ
 <dependency>
     <groupId>io.github.markpollack</groupId>
     <artifactId>journal-ocsf-writer</artifactId>
-    <version>2.0.0-SNAPSHOT</version>
+    <version>2.0.0</version>
 </dependency>
 ```
 
